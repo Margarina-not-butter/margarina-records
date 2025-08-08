@@ -1,0 +1,162 @@
+* {
+    margin: 0;
+    padding: 0;
+    user-select: none;
+}
+
+@font-face {
+    font-family: 'Margarine';
+    src: url('Margarine-Regular.ttf');
+}
+
+body {
+    background-color: black;
+    color: white;
+    font-family: 'Margarine';
+}
+
+li {
+    list-style-position: inside;
+    list-style-type: '-> ';
+}
+
+#title {
+    text-align: center;
+}
+
+.exagerated {
+    color: #8207b7;
+}
+
+.exageratedLight {
+    color: #CF6CF9;
+}
+
+header {
+    background-color: white;
+    color: black;
+    z-index: 1;
+    padding: 20px;
+    border-radius: 10px;
+    border: 10px solid black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+header a {
+    color: black;
+}
+
+header ul {
+    list-style-type: none;
+    width: fit-content;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+a {
+    transition: .4s;
+    color: #CF6CF9;
+    text-decoration: none;
+    text-decoration: underline #8207b7 wavy 1px;
+}
+
+a:hover {
+    color: #8207b7;
+}
+
+#albumWall {
+    position: relative;
+    opacity: .4;
+    width: 100%;
+    height: fit-content;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+#albumWall img {
+    flex: 1 1 auto;
+    min-width: 24vw;
+    width: 24vw;
+    height: 24vw;
+    object-fit: cover;
+    user-drag: none;
+    -webkit-user-drag: none;
+    user-select: none;
+    -moz-user-select: none;
+    -webkit-user-select: none;
+    -ms-user-select: none;
+}
+
+#albumWallHelper {
+    height: 100vh;
+    overflow: hidden;
+}
+
+main {
+    font-size: x-large;
+    box-sizing: border-box;
+    min-height: 100vh;
+    background-color: black;
+    border-top: 10px solid #8207b7;
+    padding: 40px;
+}
+
+main .subtitle {
+    font-size: x-large;
+    color: #F3DBFB;
+    text-decoration: underline #8207b7 wavy 2px;
+    margin-bottom: 30px;
+}
+
+p, ul {
+    margin-bottom: 15px;
+}
+
+#mainContent {
+    padding-left: 60px;
+}
+
+#bottomQuote {
+    text-align: center;
+    font-size: xx-large;
+    margin-top: 50px;
+}
+
+.rainbow-text {
+    background: linear-gradient(to right, #CF6CF9, #F3DBFB, #CF6CF9);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    animation: rainbow_animation 6s ease-in-out infinite;
+    background-size: 400% 100%;
+}
+
+.notBlurry {
+    image-rendering: pixelated;
+}
+
+@keyframes rainbow_animation {
+    0%,100% {
+        background-position: 0 0;
+    }
+
+    50% {
+        background-position: 100% 0;
+    }
+}
+
+@media screen and (max-width: 1280px) {
+    #albumWall img {
+    min-width: 49vw;
+    width: 49vw;
+    height: 49vw;
+    }
+    #mainContent {
+        padding-left: 0;
+    }
+}
